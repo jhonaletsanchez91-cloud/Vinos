@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vino Astida | Licores Artesanales - Manizales</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        .text-gold { color: #d4af37; }
+        .bg-gold { background-color: #d4af37; }
+        
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5);
+        }
+        .icon-container {
+            transition: all 0.5s ease;
+        }
+        .product-card:hover .icon-container {
+            transform: scale(1.2) rotate(10deg);
+        }
+    </style>
+</head>
+<body class="bg-stone-950 text-stone-100 font-sans antialiased">
+
+    <!-- HERO -->
+    <header class="bg-gradient-to-br from-stone-900 to-black py-24 text-center border-b border-amber-900/30">
+        <div class="max-w-4xl mx-auto px-4">
+            <span class="inline-block px-5 py-2 bg-amber-900/70 text-amber-300 text-sm tracking-widest rounded-full mb-6">
+                ARTESANAL • PREMIUM
+            </span>
+            <h1 class="text-6xl md:text-7xl font-serif font-bold tracking-tighter">VINO ASTIDA</h1>
+            <p class="text-gold text-3xl mt-4">Licores Artesanales de Manizales</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-16">
+        
+        <h2 class="text-4xl font-serif text-center mb-4">Nuestra Selección Premium</h2>
+        <p class="text-stone-400 text-center mb-12">Presentaciones de 1 Litro</p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Vino Tradicional -->
+            <div class="product-card bg-stone-900 rounded-3xl overflow-hidden border border-stone-700">
+                <div class="h-72 flex items-center justify-center bg-stone-950">
+                    <div class="icon-container text-9xl text-amber-600">
+                        <i class="fa-solid fa-wine-bottle"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-semibold mb-3">Vino Tradicional Abocado</h3>
+                    <p class="text-stone-400 mb-6">El clásico balanceado, de textura suave y notas maduras. Ideal para asados y celebraciones.</p>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-bold">$15.000</span>
+                        <span class="text-stone-500">/ litro</span>
+                    </div>
+                    <a href="https://wa.me/573154046275?text=Hola,%20quiero%20el%20Vino%20Tradicional%20($15.000)" 
+                       target="_blank"
+                       class="block w-full bg-amber-700 hover:bg-amber-600 py-4 rounded-2xl text-center font-medium transition-all">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Pedir por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Vino Surtido -->
+            <div class="product-card bg-stone-900 rounded-3xl overflow-hidden border border-stone-700">
+                <div class="h-72 flex items-center justify-center bg-stone-950">
+                    <div class="icon-container text-9xl text-purple-600">
+                        <i class="fa-solid fa-grapes"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-semibold mb-3">Vino Surtido de Sabores</h3>
+                    <p class="text-stone-400 mb-6">Fresco y frutal. Una explosión artesanal de sabores que refresca el paladar.</p>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-bold">$15.000</span>
+                        <span class="text-stone-500">/ litro</span>
+                    </div>
+                    <a href="https://wa.me/573154046275?text=Hola,%20quiero%20el%20Vino%20Surtido%20de%20Sabores%20($15.000)" 
+                       target="_blank"
+                       class="block w-full bg-amber-700 hover:bg-amber-600 py-4 rounded-2xl text-center font-medium transition-all">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Pedir por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Crema de Whisky -->
+            <div class="product-card bg-gradient-to-br from-amber-950 to-stone-900 rounded-3xl overflow-hidden border border-amber-500/50 relative">
+                <div class="absolute top-6 right-6 bg-gold text-stone-950 text-xs font-bold px-5 py-2 rounded-full">MÁS VENDIDO</div>
+                
+                <div class="h-72 flex items-center justify-center bg-stone-950">
+                    <div class="icon-container text-9xl text-gold">
+                        <i class="fa-solid fa-whiskey-glass"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-semibold mb-3 text-gold">Crema de Whisky Premium</h3>
+                    <p class="text-stone-400 mb-6">Textura ultra cremosa con notas de vainilla, cacao y café.</p>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-bold text-gold">$26.000</span>
+                        <span class="text-stone-500">/ litro</span>
+                    </div>
+                    <a href="https://wa.me/573154046275?text=Hola,%20quiero%20la%20Crema%20de%20Whisky%20($26.000)" 
+                       target="_blank"
+                       class="block w-full bg-gold hover:bg-amber-400 text-stone-950 font-bold py-4 rounded-2xl text-center transition-all">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Pedir Crema
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Domicilio -->
+        <div class="mt-20 bg-stone-900 border border-stone-700 rounded-3xl p-10 text-center">
+            <i class="fa-solid fa-truck-fast text-5xl text-amber-400 mb-6"></i>
+            <h3 class="text-3xl font-semibold mb-4">Domicilio en Manizales</h3>
+            <p class="text-stone-300 max-w-md mx-auto">
+                Entrega <strong>gratis</strong> en Barrio Fátima y zonas universitarias.<br>
+                Otros barrios: tarifa mínima con domiciliario.
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 text-center text-sm text-stone-500">
+        <div class="max-w-md mx-auto">
+            <p class="mb-6 font-medium text-stone-400">Medios de Pago</p>
+            <div class="flex flex-wrap justify-center gap-4 text-sm">
+                <span class="bg-stone-900 px-6 py-3 rounded-2xl border border-stone-800">NEQUI</span>
+                <span class="bg-stone-900 px-6 py-3 rounded-2xl border border-stone-800">BANCOLOMBIA</span>
+                <span class="bg-stone-900 px-6 py-3 rounded-2xl border border-stone-800">DAVIVIENDA</span>
+                <span class="bg-stone-900 px-6 py-3 rounded-2xl border border-stone-800">Bre-B</span>
+            </div>
+        </div>
+        <p class="mt-10 text-xs">© 2026 Vino Astida • Manizales, Caldas</p>
+        <p class="text-[10px] mt-3">El exceso de alcohol es perjudicial para la salud. Prohibido el expendio a menores de edad.</p>
+    </footer>
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/573154046275" target="_blank"
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 transition-all hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+</html>
